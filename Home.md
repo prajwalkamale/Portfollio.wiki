@@ -4,7 +4,7 @@
     <meta charset="UTF-8" />
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Home | Abhisek Gupta</title>
+    <title>Home | Prajwal Kamale</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
@@ -31,7 +31,7 @@
     <header class="hero">
       <img class="hero-img" src="images/hero.svg" alt="" />
       <h1 class="hero-heading">
-        Prajwal Kamale | the <span>Cloud Developer and Data Analyst</span>
+        Prajwal Kamale |<span>Cloud Developer and Data Analyst</span>
       </h1>
     </header>
     <!--End of Header-->
